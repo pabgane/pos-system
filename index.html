@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POS System</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f5f6fa;
+      font-family: "Poppins", sans-serif;
+    }
+    .navbar {
+      background-color: #000;
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+    }
+    .nav-link:hover {
+      color: #00bcd4 !important;
+    }
+
+    .section-title {
+      font-size: 30px;
+      font-weight: bold;
+      color: #0d6efd;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .form-section {
+      background-color: #e3f2fd;
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .form-control {
+      border-radius: 10px;
+    }
+
+    .btn {
+      border-radius: 10px;
+    }
+
+    .table {
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .table thead {
+      background-color: #0d6efd;
+      color: white;
+    }
+
+    .btn-save { background-color: #28a745; color: white; }
+    .btn-update { background-color: #ffc107; color: white; }
+    .btn-delete { background-color: #dc3545; color: white; }
+
+    .btn-save:hover, .btn-update:hover, .btn-delete:hover {
+      opacity: 0.9;
+    }
+    footer{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    background: #262626;
+    color: #ffffff;
+    font-weight: 300;
+
+}
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">POS System</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon bg-light"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Customer</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Items</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Orders</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Welcome Section -->
+<section class="text-center text-dark py-5">
+  <h1 class="fw-bold">Welcome To POS System</h1>
+  <p>We are glad to have you here …. <br><b>Happy Shopping!!</b></p>
+</section>
+
+<!-- Customer Section -->
+<section class="container">
+  <h2 class="section-title"><i class="fa-solid fa-user"></i> Customer</h2>
+  <div class="form-section">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label>Customer ID</label>
+        <input type="text" class="form-control" placeholder="C001">
+      </div>
+      <div class="col-md-6">
+        <label>Contact Number</label>
+        <input type="text" class="form-control" placeholder="0712345678">
+      </div>
+      <div class="col-md-6">
+        <label>Customer Name</label>
+        <input type="text" class="form-control" placeholder="Paboda Ganearachchi">
+      </div>
+      <div class="col-md-6">
+        <label>Customer Address</label>
+        <input type="text" class="form-control" placeholder="Rathnapura">
+      </div>
+    </div>
+
+    <div class="mt-4 text-center">
+      <button class="btn btn-save me-2">Save</button>
+      <button class="btn btn-update me-2">Update</button>
+      <button class="btn btn-delete">Delete</button>
+    </div>
+  </div>
+
+  <table class="table table-bordered text-center">
+    <thead>
+    <tr>
+      <th>Customer ID</th>
+      <th>Customer Name</th>
+      <th>Contact Number</th>
+      <th>Address</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>C001</td>
+      <td>Paboda Ganearachchi</td>
+      <td>0712345678</td>
+      <td>Rathnapura</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Items Section -->
+<section class="container">
+  <h2 class="section-title"><i class="fa-solid fa-box"></i> Items</h2>
+  <div class="form-section">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label>Item ID</label>
+        <input type="text" class="form-control" placeholder="I001">
+      </div>
+      <div class="col-md-6">
+        <label>Item Price</label>
+        <input type="text" class="form-control" placeholder="40.00">
+      </div>
+      <div class="col-md-6">
+        <label>Item Name</label>
+        <input type="text" class="form-control" placeholder="Book">
+      </div>
+      <div class="col-md-6">
+        <label>Quantity</label>
+        <input type="text" class="form-control" placeholder="500">
+      </div>
+    </div>
+
+    <div class="mt-4 text-center">
+      <button class="btn btn-save me-2">Save</button>
+      <button class="btn btn-update me-2">Update</button>
+      <button class="btn btn-delete">Delete</button>
+    </div>
+  </div>
+
+  <table class="table table-bordered text-center">
+    <thead>
+    <tr>
+      <th>Item ID</th>
+      <th>Item Name</th>
+      <th>Item Price</th>
+      <th>Quantity</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>I001</td>
+      <td>Book</td>
+      <td>40.00</td>
+      <td>500</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Orders Section -->
+<section class="container mb-5">
+  <h2 class="section-title"><i class="fa-solid fa-file-invoice"></i> Orders</h2>
+  <div class="form-section">
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label>Order ID</label>
+        <input type="text" class="form-control" placeholder="O001">
+      </div>
+      <div class="col-md-6">
+        <label>Order Date</label>
+        <input type="date" class="form-control">
+      </div>
+      <div class="col-md-6">
+        <label>Item Code</label>
+        <input type="text" class="form-control" placeholder="I001">
+      </div>
+      <div class="col-md-6">
+        <label>Item Name</label>
+        <input type="text" class="form-control" placeholder="Book">
+      </div>
+      <div class="col-md-6">
+        <label>Qty On Stock</label>
+        <input type="text" class="form-control" placeholder="500">
+      </div>
+      <div class="col-md-6">
+        <label>Quantity</label>
+        <input type="text" class="form-control" placeholder="5">
+      </div>
+    </div>
+
+    <div class="mt-4 text-center">
+      <button class="btn btn-success me-2">Add</button>
+      <button class="btn btn-danger">Place Order</button>
+    </div>
+  </div>
+
+  <table class="table table-bordered text-center">
+    <thead>
+    <tr>
+      <th>Order ID</th>
+      <th>Item Code</th>
+      <th>Quantity</th>
+      <th>Price</th>
+      <th>Total</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+      <td>O001</td>
+      <td>I001</td>
+      <td>2</td>
+      <td>40.00</td>
+      <td>80.00</td>
+    </tr>
+    </tbody>
+  </table>
+</section>
+<!-- footer -->
+<footer>
+  Copyright © 2025 Paboda Ganearachchi . All right reserved.
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
